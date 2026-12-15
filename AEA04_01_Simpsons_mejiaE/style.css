@@ -1,0 +1,29 @@
+p {
+    text-align: justify;
+}
+
+.pica { 
+    float: left;
+    clear: left;
+}
+
+.rasca { 
+    float: right;
+    clear: right;
+}
+
+
+.doble {
+    column-count: 2;
+    column-gap: 20px;
+}
+
+.doble p {
+    margin: 0;
+}
+
+.capitular {
+    float: left;
+    margin: 0 10px 0px 0;
+    clear: left;
+}

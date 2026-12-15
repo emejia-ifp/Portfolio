@@ -1,0 +1,215 @@
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    font-size: 56px;
+    margin: 0;
+    padding: 0;
+}
+.icono {
+    background-image: url(../img/icono_ph.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 200px;
+    width: 200px;
+    margin: 50px auto;
+}
+
+h1{
+    background: rgb(178, 176, 176);
+    text-transform: uppercase;
+    width: 1120px;
+    margin: auto;
+}
+
+.filtros{
+    margin: auto;
+    width: 1100px;
+    overflow: hidden;
+}
+
+.frutas{
+    height: 530px;
+    width: 1100px;
+    padding: 10px;
+}
+
+.fruta{
+    float: left;
+    width: 200px;
+    height: 250px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.imagen{
+    height: 180px;
+    width: 180px;
+    background-image: url(../img/green_apple.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+
+}
+
+p{
+    width: 180px;
+    font-size: 16px;
+    margin: auto;
+}
+
+label{
+    display: block;
+    margin: 10px auto;
+    font-size: 16px;
+}
+
+input{
+    width: 180px;
+    display: block;
+    margin: 10px auto;
+}
+
+.fusiones{
+    clear: both;
+    margin: auto;
+    width: 1110px;
+}
+
+.desenfocar{
+    filter: blur(10px);
+}
+
+.grisos{
+    filter: grayscale(100%);
+}
+
+.ombra{
+    filter: drop-shadow(10px 10px 5px #000);
+}
+
+.sepia{
+    filter: sepia(100%);
+}
+
+.lluminositat{
+    filter: brightness(150%);
+}
+
+.contrast{
+    filter: contrast(200%);
+}
+.tono{
+    filter: hue-rotate(90deg);
+}
+
+.invertir{
+    filter: invert(100%);
+}
+.saturar{
+    filter: saturate(200%);
+}
+.opacitat{
+    filter: opacity(50%);
+}
+
+
+.interuptor{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.interuptor input[type="checkbox"]{
+    display: inline-block;
+    width: auto;
+    margin: 0;
+}
+
+.interuptor label{
+    display: inline;
+    margin: 0;
+}
+
+
+.efectes{
+    display: grid;
+    grid-template-columns: repeat(5, 200px);
+    justify-content: space-between;
+    row-gap: 20px;
+}
+
+.efectes > h1{
+    grid-column: 1 / -1;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.fruta_efecte{
+    width: 200px;
+    height: 250px;
+    background-color: red;
+    background-image: url(../img/green_apple.png);
+    background-repeat: no-repeat;
+    background-size: 200px 200px;
+}
+
+.superposat{
+    width: 200px;
+    height: 200px;
+    background-image: url(../img/tomate.png);
+    background-repeat: no-repeat;
+    background-size: 200px 200px;
+}
+
+.multiplicar .superposat{
+    mix-blend-mode: multiply;
+}
+
+.trama .superposat{
+    mix-blend-mode: screen;
+}
+
+.sobreposar .superposat{
+    mix-blend-mode: overlay;
+}
+
+.enfoscar .superposat{
+    mix-blend-mode: darken;
+}
+
+.aclarir .superposat{
+    mix-blend-mode: lighten;
+}
+
+.darken .superposat{
+    mix-blend-mode: color-dodge;
+}
+.lighten .superposat{
+    mix-blend-mode: color-burn;
+}
+.intensitat .superposat{
+    mix-blend-mode: hard-light;
+}
+.suau .superposat{
+    mix-blend-mode: soft-light;
+}
+.diferencia .superposat{
+    mix-blend-mode: difference;
+}
+.exclusio .superposat{
+    mix-blend-mode: exclusion;
+}
+.hue .superposat{
+    mix-blend-mode: hue;
+}
+.saturacio .superposat{
+    mix-blend-mode: saturation;
+}
+.color .superposat{
+    mix-blend-mode: color;
+}
+.luminositat .superposat{
+    mix-blend-mode: luminosity;
+}   

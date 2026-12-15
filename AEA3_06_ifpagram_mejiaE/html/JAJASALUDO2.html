@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dos fantasmitos</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background: navy;
+      font-family: sans-serif;
+    }
+
+    .escena {
+      width: min(760px, 100%);
+      padding: 48px 24px 70px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      gap: clamp(24px, 8vw, 90px);
+    }
+
+    .fantasma {
+      position: relative;
+      flex: 0 1 260px;
+      width: 260px;
+      height: 330px;
+      border-radius: 130px 130px 18px 18px;
+      background: #fff;
+      filter: drop-shadow(0 8px 8px rgb(34 66 92 / 40%));
+    }
+
+    .fantasma::after {
+      position: absolute;
+      top: 100%;
+      left: 20px;
+      width: 220px;
+      height: 42px;
+      background: radial-gradient(circle at 36px 0, #fff 36px, transparent 37px) 0 0 / 73px 42px repeat-x;
+      content: "";
+    }
+
+    .ojo {
+      position: absolute;
+      top: 110px;
+      width: 24px;
+      height: 34px;
+      border-radius: 50%;
+      background: #263746;
+    }
+
+    .ojo-izquierdo {
+      left: 78px;
+    }
+
+    .ojo-derecho {
+      right: 78px;
+    }
+
+    .boca {
+      position: absolute;
+      top: 175px;
+      left: 113px;
+      width: 34px;
+      height: 42px;
+      border-radius: 50%;
+      background: #263746;
+    }
+
+    .adorno-hombre {
+      position: absolute;
+      top: 235px;
+      left: 86px;
+      width: 88px;
+      height: 76px;
+    }
+
+    .boton {
+      position: absolute;
+      top: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #b7b7b7;
+    }
+
+    .boton-izquierdo {
+      left: 8px;
+    }
+
+    .boton-derecho {
+      right: 8px;
+    }
+
+    .corbata {
+      position: absolute;
+      top: 8px;
+      left: 34px;
+      width: 20px;
+      height: 64px;
+      border-radius: 6px 6px 12px 12px;
+      background: #b7b7b7;
+      clip-path: polygon(0 0, 100% 0, 100% 70%, 50% 100%, 0 70%);
+    }
+
+    .adorno-mujer {
+      position: absolute;
+      top: 230px;
+      left: 59px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .broche {
+      position: relative;
+      width: 62px;
+      height: 62px;
+      display: grid;
+      place-items: center;
+      border: 6px solid #f3a6c8;
+      border-radius: 50%;
+      background: #ffd5e6;
+    }
+
+    .broche::after {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #c94f87;
+      content: "";
+    }
+
+    @media (max-width: 520px) {
+      .escena {
+        gap: 28px;
+        padding-inline: 16px;
+      }
+
+      .fantasma {
+        flex-basis: 210px;
+        width: 210px;
+        height: 280px;
+        border-radius: 105px 105px 16px 16px;
+      }
+
+      .fantasma::after {
+        left: 15px;
+        width: 180px;
+        height: 36px;
+        background-size: 60px 36px;
+        background-image: radial-gradient(circle at 30px 0, #fff 30px, transparent 31px);
+      }
+
+      .ojo {
+        top: 95px;
+        width: 20px;
+        height: 29px;
+      }
+
+      .ojo-izquierdo {
+        left: 62px;
+      }
+
+      .ojo-derecho {
+        right: 62px;
+      }
+
+      .boca {
+        top: 145px;
+        left: 91px;
+        width: 28px;
+        height: 35px;
+      }
+
+      .adorno-hombre {
+        top: 200px;
+        left: 65px;
+        transform: scale(.8);
+        transform-origin: top left;
+      }
+
+      .adorno-mujer {
+        top: 210px;
+        left: 52px;
+        gap: 12px;
+        transform: scale(.9);
+        transform-origin: top left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="escena">
+    <div class="fantasma" role="img" aria-label="Fantasmito con corbata y dos botones">
+      <span class="ojo ojo-izquierdo"></span>
+      <span class="ojo ojo-derecho"></span>
+      <span class="boca"></span>
+      <div class="adorno-hombre" aria-hidden="true">
+        <span class="boton boton-izquierdo"></span>
+        <span class="boton boton-derecho"></span>
+        <span class="corbata"></span>
+      </div>
+    </div>
+    <div class="fantasma" role="img" aria-label="Fantasmito con dos broches rosados">
+      <span class="ojo ojo-izquierdo"></span>
+      <span class="ojo ojo-derecho"></span>
+      <span class="boca"></span>
+      <div class="adorno-mujer" aria-hidden="true">
+        <span class="broche"></span>
+        <span class="broche"></span>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

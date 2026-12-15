@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <author name="Eduardo Mejía Cabello">
+            <title>PhotoShop</title>
+            <link rel="stylesheet" href="../css/reset.css">
+            <link rel="stylesheet" href="../css/style.css">
+        </head>
+        <body>
+
+            <div class="icono"></div>
+            <div class="filtros">
+                <h1>Filtres</h1>
+                <div class="frutas">
+                    <div class="fruta">
+                        <img src="../img/green_apple.png" alt="Green Apple"
+                            class="imagen desenfocar">
+                        <p>Desenfocar</p>
+                        <input type="range" min="0" max="100" value="50"
+                            data-filter="blur" aria-label="Desenfocar">
+                    </div>
+                    <div class="fruta">
+                        <img src="../img/green_apple.png" alt="Green Apple"
+                            class="imagen grisos">
+                        <p>Grisos</p>
+                        <input type="range" min="0" max="100" value="50"
+                            data-filter="grayscale" aria-label="Grisos">
+                    </div>
+                    <div class="fruta">
+                        <img src="../img/green_apple.png" alt="Green Apple"
+                            class="imagen ombra">
+                        <p>Ombra</p>
+                        <input type="range" min="0" max="100" value="50"
+                            data-filter="shadow" aria-label="Ombra">
+                    </div>
+                    <div class="fruta">
+                        <img src="../img/green_apple.png" alt="Green Apple"
+                            class="imagen sepia">
+                        <p>Sèpia</p>
+                        <input type="range" min="0" max="100" value="50"
+                            data-filter="sepia" aria-label="Sèpia">
+                    </div>
+                    <div class="fruta">
+                        <img src="../img/green_apple.png" alt="Green Apple"
+                            class="imagen lluminositat">
+                        <p>Lluminositat</p>
+                        <input type="range" min="0" max="100" value="50"
+                            data-filter="brightness" aria-label="Lluminositat">
+                    </div>
+                    <div class="fruta">
+                        <img src="../img/green_apple.png" alt="Green Apple"
+                            class="imagen contrast">
+                        <p>Contrast</p>
+                        <input type="range" min="0" max="100" value="50"
+                            data-filter="contrast" aria-label="Contrast">
+                    </div>
+                    <div class="fruta">
+                        <img src="../img/green_apple.png" alt="Green Apple"
+                            class="imagen tono">
+                        <p>To</p>
+                        <input type="range" min="0" max="100" value="50"
+                            data-filter="hue" aria-label="To">
+                    </div>
+                    <div class="fruta">
+                        <img src="../img/green_apple.png" alt="Green Apple"
+                            class="imagen invertir">
+                        <p>Invertir</p>
+                        <input type="range" min="0" max="100" value="50"
+                            data-filter="invert" aria-label="Invertir">
+                    </div>
+                    <div class="fruta">
+                        <img src="../img/green_apple.png" alt="Green Apple"
+                            class="imagen saturar">
+                        <p>Saturar</p>
+                        <input type="range" min="0" max="100" value="50"
+                            data-filter="saturate" aria-label="Saturar">
+                    </div>
+                    <div class="fruta">
+                        <img src="../img/green_apple.png" alt="Green Apple"
+                            class="imagen opacitat">
+                        <p>Opacitat</p>
+                        <input type="range" min="0" max="100" value="50"
+                            data-filter="opacity" aria-label="Opacitat">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="fusiones">
+                <div class="efectes">
+                    <h1>Modes de fusió</h1>
+
+                    <div class="efecte">
+                        <div class="fruta_efecte multiplicar">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="multiplicar"
+                                    aria-label="Multiplicar">
+                                <label for="multiplicar">Multiplicar</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="efecte">
+                        <div class="fruta_efecte trama">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="trama"
+                                    aria-label="Trama">
+                                <label for="trama">Trama</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="efecte">
+                        <div class="fruta_efecte sobreposar">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="sobreposar"
+                                    aria-label="Sobreposar">
+                                <label for="sobreposar">Sobreposar</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="efecte">
+                        <div class="fruta_efecte enfoscar">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="enfoscar"
+                                    aria-label="Enfoscar">
+                                <label for="enfoscar">Enfoscar</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="efecte">
+                        <div class="fruta_efecte aclarir">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="aclarir"
+                                    aria-label="Aclarir">
+                                <label for="aclarir">Aclarir</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="efecte">
+                        <div class="fruta_efecte darken">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="darken"
+                                    aria-label="Darken">
+                                <label for="darken">Darken</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="efecte">
+                        <div class="fruta_efecte lighten">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="lighten"
+                                    aria-label="Lighten">
+                                <label for="lighten">Lighten</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="efecte">
+                        <div class="fruta_efecte intensitat">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="intensitat"
+                                    aria-label="Intensitat">
+                                <label for="intensitat">Intensitat</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="efecte">
+                        <div class="fruta_efecte suau">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="suau"
+                                    aria-label="Suau">
+                                <label for="suau">Suau</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="efecte">
+                        <div class="fruta_efecte diferencia">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="diferencia"
+                                    aria-label="Diferencia">
+                                <label for="diferencia">Diferencia</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="efecte">
+                        <div class="fruta_efecte exclusio">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="exclusio"
+                                    aria-label="Exclusio">
+                                <label for="exclusio">Exclusio</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="efecte">
+                        <div class="fruta_efecte hue">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="hue"
+                                    aria-label="Hue">
+                                <label for="hue">Hue</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="efecte">
+                        <div class="fruta_efecte saturacio">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="saturacio"
+                                    aria-label="saturacio">
+                                <label for="saturacio">Saturation</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="efecte">
+                        <div class="fruta_efecte color">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="color"
+                                    aria-label="Color">
+                                <label for="color">Color</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="efecte">
+                        <div class="fruta_efecte luminositat">
+                            <div class="superposat"></div>
+                            <div class="interuptor">
+                                <input type="checkbox" id="luminositat"
+                                    aria-label="Luminositat">
+                                <label for="luminositat">Luminositat</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <script src="../js/filters.js"></script>
+        </body>
+    </html>

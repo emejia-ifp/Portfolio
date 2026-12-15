@@ -1,0 +1,147 @@
+body {
+    background: white;
+    margin: 0;
+    font-family: Helvetica, sans-serif;
+}
+
+div {
+    background: white;
+    color: #666;
+}
+
+.site-header {
+    background: #fff;
+    height: 40px;
+    overflow: hidden;
+}
+
+.introduction {
+    background-color: #6c3;
+    background-image: url(img/img-hero-full-list.png);
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: 400px center;
+    height: 550px;
+}
+
+.all-in-one {
+    background-color: #fff;
+    background-image: url(img/allinone.jpg);
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: 400px 0;
+    height: 641px;
+}
+
+.useful {
+    color: #ccc;
+    background-color: #333;
+    background-image: url(img/curator-short.png);
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: 400px 0;
+    height: 500px;
+}
+
+.fast {
+    background-color: #eeecee;
+    background-image: url(img/img-hero-full-list.png);
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: 400px center;
+    height: 550px;
+}
+
+.easy-sharing {
+    background-color: #6c3;
+    background-image: url(img/mobile-share.png);
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: 400px bottom;
+    height: 550px;
+}
+
+.everywhere {
+    background-color: #eeecee;
+    background-image: url(img/anywhere.png);
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: 400px 0;
+    height: 643px;
+}
+
+.app-downloads {
+    background-color: #333;
+    background-repeat: no-repeat;
+    background-size: auto;
+    height: 200px;
+    text-align: left;
+    padding: 10px;
+    padding-left: 400px;
+}
+
+.prova {
+    width: 400px;
+    height: 400px;
+    background: red;
+    overflow: hidden;
+}
+
+.petit {
+    width: 100px;
+    height: 100px;
+    background: orange;
+    border: 0 yellow solid;
+    margin: 0 auto;
+    padding: 50px;
+}
+
+h1 {
+    font-size: 18px;
+    line-height: 22px;
+    width: 350px;
+    margin: 0;
+    padding: 25px;
+    text-align: center;
+}
+
+p {
+    width: 350px;
+    margin: 0;
+    padding: 5px 25px;
+    text-align: justify;
+}
+
+a {
+    font-size: 13px;
+    margin: 20px;
+}
+
+li {
+    display: inline-block;
+    padding: 7px;
+    background-color: #6c3;
+    color: #fff;
+    height: 30px;
+    border-radius: 4px;
+}
+
+ul {
+    display: inline;
+}
+
+.torna {
+    width: 100px;
+    height: 100px;
+    background-color: #6c3;
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    border-radius: 50%;
+    padding: 0px;
+    box-shadow: 5px 5px black;
+    text-align: center;
+    line-height: 110px;
+    font-size: 50px;
+    color: white;
+}

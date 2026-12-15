@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    background-color: #222;
+    color: #fff;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.logo{
+    width: 42px;
+    height: 40px;
+    margin: 5px 20px;
+    text-align: center;
+    vertical-align: middle;
+}
+.barra {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.barra a {
+    display: inline-block;
+    margin-right: 5px;
+    padding-bottom: 2px;
+    color: #ccc;
+    text-decoration: none;
+}
+
+.barra a:hover {
+    color: #fff;
+    border-bottom: 2px solid #fff;
+}
+
+.logotip {
+    width: 42px;
+    height: 40px;
+    margin: 5px 20px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.enllacos {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.xarxes {
+    clear: both;
+    float: right;
+    margin: 15px 20px 0 0;
+}
+
+.contingut {
+    padding: 70px 20px 30px;
+}
+
+.seccio {
+    margin-bottom: 25px;
+}
+
+.seccio h1 {
+    margin: 0 0 15px;
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.fitxa {
+    display: inline-block;
+    width: 175px;
+    margin: 0 20px 20px 0;
+    vertical-align: top;
+    font-size: 14px;
+}
+
+.portada {
+    display: flex;
+    width: 175px;
+    height: 260px;
+    color: #fff;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.portada img{
+    border-radius: 5px;
+}
+
+.vist{
+    -webkit-filter: grayscale(100%);
+    -moz-filter: grayscale(100%);
+    filter: grayscale(100%);
+}
+
+.fitxa:hover .portada {
+    opacity: 0.5;
+}
+
+.fitxa h2 {
+    margin: 4px 0 8px;
+    color: #ccc;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.dades {
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    color: #ccc;
+    font-size: 11px;
+}
